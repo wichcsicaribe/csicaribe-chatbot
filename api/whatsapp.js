@@ -31,7 +31,7 @@ const GENERIC_REPLY = `¡Muchas gracias por tu interés! 🏛️
 Escriba el número:
 1 - Dinámica Estructural Completo
 2 - Dinámica Estructural Módulo III
-3 - Indicanos un Curso de Tu Interés
+3 - Indicanos el Curso de su Interés
 
 Quedo atento para ayudarle. 🤝`;
 
@@ -55,7 +55,7 @@ function getReplyByReferral(post_url, post_title, text){
   // 1. Si ya le mandamos el menú y responde 1, 2, 3
   if(msg === '1' || msg.includes('opcion 1')) return MODULO_I_REPLY;
   if(msg === '2' || msg.includes('opcion 2')) return MODULO_II_REPLY;
-  if(msg === '3' || msg.includes('opcion 3')) return `¡Perfecto! ¿Me indica qué curso le interesa? Así le comparto el brochure correcto. 🤝`;
+  if(msg === '3' || msg.includes('opcion 3')) return `¡Perfecto! ¿Me detalla el curso de su interés? Así le comparto la información correcta. 🤝`;
 
   // 2. Si escribe Módulo I explícito
   if(title.includes('modulo i') || msg.includes('modulo i')) return MODULO_I_REPLY;
