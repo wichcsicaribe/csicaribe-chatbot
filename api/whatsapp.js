@@ -14,10 +14,10 @@ async function sendWhatsApp(to, body){
   return fetch(`https://graph.facebook.com/v21.0/${phoneId}/messages`, { method: 'POST', headers: { Authorization: `Bearer ${process.env.WHATSAPP_TOKEN}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ messaging_product: 'whatsapp', to, type: 'text', text: { body } }) });
 }
 // ===
-// === BOT - SOLO SE VENDE MÓDULO II POR AHORA ===
+// === BOT - SOLO SE VENDE MÓDULO III POR AHORA ===
 const MODULO_II_REPLY = `¡Muchas gracias por tu interés en el curso! 🏛️
 En el siguiente enlace podrás revisar el brochure completo con el temario, fechas, precios y detalles de inscripción:
-🔗 https://drive.google.com/file/d/1izd3TYuSvvbIcZ6XzjEbiIEiWXn5gD7Q/view?usp=sharing
+🔗 https://drive.google.com/file/d/1buH0uX3jriaakXX2EUMZVpW-KkD4sKvE/view?usp=sharing
 Si tienes alguna consulta adicional o deseas confirmar tu vacante, quedo atento para ayudarte. 🤝`;
 
 const MODULO_I_REPLY = `¡Muchas gracias por tu interés en el curso! 🏛️
