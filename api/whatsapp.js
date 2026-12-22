@@ -29,9 +29,9 @@ const GENERIC_REPLY = `¡Muchas gracias por tu interés! 🏛️
 ¿Me confirma en qué curso está interesado? Así le comparto el brochure correcto con temario, fechas y precios.
 
 Escriba el número:
-1 - Dinámica Estructural Módulo I
-2 - Dinámica Estructural Módulo II
-3 - Otro curso
+1 - Dinámica Estructural Completo
+2 - Dinámica Estructural Módulo III
+3 - Indicanos un Curso de Tu Interés
 
 Quedo atento para ayudarle. 🤝`;
 
